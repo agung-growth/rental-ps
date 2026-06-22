@@ -1,0 +1,42 @@
+name: rental_ps
+description: Aplikasi penyewaan PlayStation
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  pdf: ^3.10.4
+  printing: ^5.12.0
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.1.0
+  google_fonts: ^6.1.0
+  url_launcher: ^6.1.14
+  intl: ^0.18.1
+  flutter_carousel_widget: ^2.1.1
+  flutter_launcher_icons: ^0.14.4
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/banner.jpg
+    - assets/banner2.jpg
+    - assets/banner3.jpg
+    - assets/ps2.png
+    - assets/ps4.png
+    - assets/ps5.png
+    - assets/ps3.png
